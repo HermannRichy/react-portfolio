@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+    --font-display: "Satoshi", "sans-serif";
+    --color-background: #101a20;
+    --color-default: #e7f2f7;
+    --color-heading: #ffffff;
+    --color-accent: #1387c1;
+    --color-surface: #141f26;
+    --color-contrast: #ffffff;
+    --color-mobile-nav-bg: #213642;
+}
